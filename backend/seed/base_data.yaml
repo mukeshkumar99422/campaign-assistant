@@ -7,7 +7,7 @@ brands:
   - login_id: admin_a
     email: admin.a@example.com
     name: Asha Admin
-    password: ChangeMe123!
+    password: Mm@1234
   events:
   - key: webinar
     title: Growth Webinar
@@ -209,7 +209,7 @@ brands:
   - login_id: admin_b
     email: admin.b@example.com
     name: Bela Admin
-    password: ChangeMe123!
+    password: Mm@1234
   events:
   - key: webinar
     title: Product Launch Webinar
