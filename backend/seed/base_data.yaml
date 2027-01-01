@@ -1,5 +1,4 @@
 # Demo seed data. Dates are absolute: re-date the file, or use  --shift-days N  on the loader.
-# Demo passwords are for local use only. Group sizes per brand: 7 attended+reviewed, 7 attended without review, 7 not attended.
 brands:
 - key: brand_a
   name: Brand A

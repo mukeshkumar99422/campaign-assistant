@@ -16,7 +16,7 @@ class EmailQueue(Protocol):
 
 
 def dedup_id(job: EmailJob) -> str:
-    return f"email:{job.campaign_id}:{job.participant_id}"
+    return f"email-{job.campaign_id}-{job.participant_id}"
 
 
 class QStashEmailQueue:
